@@ -3,39 +3,60 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LifeHub - day planner</title>
+<title>LifeHub: Day Planner</title>
+<meta name="description" content="LifeHub is a day planner for iPhone, iPad, Mac and Apple Watch that puts your calendar, tasks and notes in one place.">
 <style>
-:root { color-scheme: light dark; --accent: #d9641e; }
-body { font-family: -apple-system, system-ui, sans-serif; line-height: 1.6; max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
-h1 { line-height: 1.2; margin-bottom: .25rem; }
-h2 { margin-top: 2rem; font-size: 1.15rem; }
-a { color: var(--accent); }
-footer { margin-top: 3rem; font-size: .9rem; opacity: .75; }
+:root{color-scheme:light dark;--bg:#ffffff;--fg:#1d1d1f;--muted:#6e6e73;--accent:#e8731a;--card:#f5f5f7;--line:#d2d2d7}
+@media(prefers-color-scheme:dark){:root{--bg:#000000;--fg:#f5f5f7;--muted:#a1a1a6;--card:#1c1c1e;--line:#38383a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Avenir Next","Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 24px 72px}
+h1{font-size:2.2rem;line-height:1.15;margin:0 0 8px}
+h2{font-size:1.3rem;margin:2.2rem 0 .6rem}
+h3{font-size:1.05rem;margin:1.4rem 0 .4rem}
+p,li{color:var(--fg)}
+.muted{color:var(--muted)}
+a{color:var(--accent)}
+ul{padding-left:1.2rem}
+li{margin:.35rem 0}
+nav{margin-bottom:28px;font-size:.95rem}
+nav a{margin-right:18px;text-decoration:none}
+.tag{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:2px 12px;font-size:.85rem;margin-bottom:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:18px 0}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
 </style>
 </head>
 <body>
+<main>
+<nav><a href="./">Home</a><a href="privacy.html">Privacy Policy</a><a href="mailto:dahappsupport.team@gmail.com">Support</a></nav>
+<span class="tag">Day planner</span>
 <h1>LifeHub</h1>
-<p>A day planner for iPhone, iPad, Mac and Apple Watch, made by Dylan Hofmann.</p>
+<p class="muted">Your calendar, tasks and notes in one place, for iPhone, iPad, Mac and Apple Watch.</p>
 
-<h2>What it does</h2>
+<p>LifeHub brings your schedule and your to-do lists together so you can see your day without jumping between apps. It works on its own with Apple Calendar, Reminders, notes and an Inbox, and you can connect the other services you already use.</p>
+
+<h2>What LifeHub does</h2>
 <ul>
-<li>Shows your day in one place: calendar events, reminders and tasks.</li>
-<li>Keeps notes and a scratchpad.</li>
-<li>Sends optional alerts for events and due tasks, and shows your schedule in widgets.</li>
-<li>Connects to the services you choose, including Google Calendar, TickTick, ClickUp, Asana, Basecamp and Slack.</li>
+<li><strong>See your day.</strong> Events, tasks and weather on one Today screen, with widgets and an Apple Watch glance.</li>
+<li><strong>Capture quickly.</strong> Drop a thought into the Inbox with Quick Add or Siri, then sort it later.</li>
+<li><strong>Plan your time.</strong> Block out time for tasks, see when to leave for events, and track your time.</li>
+<li><strong>Bring your tools.</strong> Connect TickTick, ClickUp, Asana, Slack, Google Calendar and Cal.com. Apple Calendar and Reminders work too.</li>
+<li><strong>Sync with iCloud.</strong> Your notes, tasks and settings stay in your own iCloud account.</li>
 </ul>
 
 <h2>Google Calendar</h2>
-<p>If you connect your Google account, LifeHub shows your Google calendars alongside the rest of your day and lets you create, change and delete events. LifeHub asks for two permissions:</p>
+<div class="card">
+<p>If you choose to connect Google Calendar, LifeHub asks for permission to:</p>
 <ul>
-<li><strong>See your calendars</strong>, to list them and show their events.</li>
-<li><strong>View and edit events</strong>, so the changes you make in LifeHub are saved to Google Calendar.</li>
+<li><strong>See your calendars and their events</strong>, so it can list your calendars and show your schedule.</li>
+<li><strong>Create and change events</strong>, so you can add, edit, move or delete events and answer invitations from inside LifeHub.</li>
 </ul>
-<p>Your Google Calendar information goes directly between your device and Google. It is never sent to our server. See the <a href="privacy.html">privacy policy</a>.</p>
+<p>Your Google Calendar data goes directly between your device and Google. It is not sent to a server run by LifeHub, it is not used for advertising, and it is not sold or shared. LifeHub's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. You can disconnect at any time in LifeHub, and revoke access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+</div>
 
-<h2>Contact</h2>
-<p><a href="mailto:dahappsupport.team@gmail.com">dahappsupport.team@gmail.com</a></p>
-
-<footer><a href="privacy.html">Privacy policy</a></footer>
+<h2>Privacy and support</h2>
+<p>LifeHub has no accounts of its own, no ads and no tracking. Read the full <a href="privacy.html">Privacy Policy</a>. Questions or help: <a href="mailto:dahappsupport.team@gmail.com">dahappsupport.team@gmail.com</a>.</p>
+<footer>&copy; 2026 Dylan Hofmann &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="mailto:dahappsupport.team@gmail.com">dahappsupport.team@gmail.com</a></footer>
+</main>
 </body>
 </html>
